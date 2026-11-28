@@ -1,5 +1,4 @@
 import { Link } from "react-router-dom";
-import Home from '../pages/Accueill.jsx'
 
 export default function Salutation ({nom, theme, onToggleTheme}){
     return(
@@ -26,7 +25,6 @@ export default function Salutation ({nom, theme, onToggleTheme}){
 
 
     </header>
-        <Home/>
 
      </>   
 

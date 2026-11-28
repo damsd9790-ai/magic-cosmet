@@ -5,7 +5,7 @@
     --gold: #C9A227;
     --gold-deep: #9A7B1C;
     --radius: 12px;
-    --shadow: 10px;
+    --shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
     --space: 24px;
     --font: 
 }
@@ -31,12 +31,9 @@ body{
 
 *{
     box-sizing: border-box;
-    margin: 0 auto;
+    margin: 0;
 }
 
-img{
-    max-width: 100%;
-}
 
 /*HEADER*/
 
@@ -71,9 +68,14 @@ img{
     color: var(--gold-deep);
 }
 .container{
-    max-width: 1100px;
+    max-width: 900px;
     margin: 0 auto;
     padding: 0 20px;
+    display: grid;
+    margin-bottom: 300px;
+    grid-template-columns: 300px 300px 300px;
+    gap: 30px;
+    margin-top: 40px;
 }
 
 .btn-theme{
@@ -90,8 +92,8 @@ img{
 }
 
 form{
-     max-width: 700px;
-    margin: auto;
+    max-width: 700px;
+    margin:0 auto;
     display: flex;
     flex-direction: column;
     gap: 20px;
@@ -128,12 +130,96 @@ select{
     border-radius: 999px;
     font-weight: 600;
     cursor: pointer;
-    display: inline-block;
     text-decoration: none;
     transition: 0.4s;
 }
 
 .btn:hover{
-    transform: translateY(2px);
+    transform: translateY(-2px);
     
+}
+
+label{
+    display: block;
+    font-weight: Bold;
+    font-size: 1.3rem;
+    font-family: poppins, sans-serif;
+
+}
+
+form h1{
+    font-family: poppins, sans-serif;
+    margin-bottom: 20px;
+}
+
+/* HERO */
+.hero {
+  min-height: 75vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 60px 20px;
+  text-align: center;
+  color: #ffffff;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("/images/hero.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.hero h2 {
+  font-size: clamp(2rem, 6vw, 3.5rem);
+  letter-spacing: 3px;
+}
+
+.hero p {
+  max-width: 520px;
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+/* CATALOGUE */
+.catalogue {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: var(--space);
+  padding: 40px 0;
+}
+
+.carte {
+  background: var(--surface);
+  border: 1px solid var(--gold);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: transform 0.3s;
+}
+
+.carte:hover {
+  transform: translateY(-6px);
+}
+
+.carte img {
+  display: block;
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+.carte h3 {
+  padding: 16px 16px 0;
+  color: var(--gold-deep);
+}
+
+.carte p {
+  padding: 8px 16px;
+  font-size: 0.95rem;
+}
+
+.carte .prix {
+  padding-bottom: 16px;
+  font-weight: 600;
+  color: var(--gold-deep);
 }

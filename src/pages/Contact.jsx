@@ -27,8 +27,7 @@ function RendezVous(){
     }
 
     return(
-        <main className="container">
-            <form onSubmit={envoyer} className="formulaire">
+            <form onSubmit={envoyer}>
                         <h1>PRENEZ RENDEZ VOUS DES MAINTENANT</h1>
 
                 <label htmlFor="nom">Nom</label>
@@ -51,10 +50,6 @@ function RendezVous(){
                 
             </form>
 
-            <footer>
-                <p>tout droits réservés  MAGIC COSMET</p>
-            </footer>
-        </main>
     );
 } 
 

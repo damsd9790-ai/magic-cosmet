@@ -4,7 +4,7 @@ import Apropos from './pages/APropos.jsx'
 import { useState,useEffect } from 'react';
 import {Routes, Route} from 'react-router-dom';
 import Contact from './pages/Contact.jsx'; 
-import Home from './pages/Accueill.jsx';
+import Accueil from './pages/Accueill.jsx';
 function App(){
   const [theme, setTheme] = useState("light");
   
@@ -25,7 +25,7 @@ function App(){
 
     {/*les différents chemins de chaque lien de la navbar*/}
     <Routes>
-      <Route path='/' element={<Home/>}/>
+      <Route path='/Accueil' element={<Accueil/>}/>
       <Route path='/produits' element={<Produits/>}/>
       <Route path='/Apropos' element={<Apropos/>}/>
       <Route path='/Contact' element={<Contact/>}/>
