@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-
+import{ Sun, Moon } from "lucide-react";
 export default function Salutation ({nom, theme, onToggleTheme}){
     return(
      <>   
@@ -8,7 +8,7 @@ export default function Salutation ({nom, theme, onToggleTheme}){
         <nav className="menu">
 
                 <button onClick={onToggleTheme} className="btn-theme">
-                    {theme === "light" ? "sombre" : "clair"}
+                    {theme === "light" ? <Moon /> : <Sun />}
                 </button>
 
                 <Link to="/Accueil" >Accueil</Link>

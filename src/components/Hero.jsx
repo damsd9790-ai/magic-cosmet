@@ -4,7 +4,7 @@ export default function Hero({titre, slogan, texteBouton}){
         <section className="hero">
             <h2>{titre}</h2>
             <p>{slogan}</p>
-            <button className="btn"><Link to = "/Produits">{texteBouton}</Link></button>
+            <Link className="btn hero-cta" to="/Produits">{texteBouton}</Link>
         </section>
     )
 }
